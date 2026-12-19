@@ -16,6 +16,14 @@ A tradeskill helper for WoW Forever: the cheapest way to level any profession, a
 - Learns as you play: vendors, quest offers and trainers you see are remembered, and the ones we do not know yet fill in
 - Put an arrow on the nearest place to get a recipe (TomTom, or the game's own map pin)
 
+## Screenshots
+
+![The planner](docs/skillbench-shot-1.png)
+
+![Cooking](docs/skillbench-shot-2.png)
+
+![First Aid](docs/skillbench-shot-3.png)
+
 ## Commands
 
 - `/skillbench` opens the planner (`/sb` and `/skillup` work too)
