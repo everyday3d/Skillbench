@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Skillbench
+## Notes: A tradeskill helper: the cheapest way to level any profession, and where every recipe comes from.
+## Version: 0.1.0
+## X-Whats-New: 0.1.0 | First release: plan any profession from your skill to a goal with the shopping list, and look up where a recipe is learned, sold or dropped.
+## Author: everyday3d
+## X-Website: https://github.com/everyday3d/Skillbench
+## License: GPL-3.0-or-later
+## IconTexture: Interface\AddOns\Skillbench\media\icon
+## SavedVariables: SkillbenchDB
+## OptionalDeps: ForeverLazy, Questie, Auctionator, TradeSkillMaster, TomTom
+
+Debug.lua
+Core.lua
+Look.lua
+SkillData.lua
+SkillUp.lua
+SkillSeen.lua
+SkillUpUI.lua
