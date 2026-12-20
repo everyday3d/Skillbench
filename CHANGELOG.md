@@ -1,5 +1,13 @@
 # Skillbench changelog
 
+## 0.1.1
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with `/skillbench new`.
+- A shout out to the guild Leave it to Cleaver.
+
 ## 0.1.0
 
 First version. It started as the Skill-Up Planner inside Forever Lazy and is now its own addon.

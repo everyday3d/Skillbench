@@ -1,0 +1,19 @@
+-- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
+local ADDON, ns = ...
+ns.NewsData = {
+    { version = "0.1.1", changes = {
+        "Fully restart the game after updating (this version adds a new file).",
+        "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /skillbench new.",
+        "A shout out to the guild Leave it to Cleaver.",
+    } },
+    { version = "0.1.0", changes = {
+        "First version. It started as the Skill-Up Planner inside Forever Lazy and is now its own addon.",
+        "Plans any of the eight crafts from your skill to a goal, with the cost of each step",
+        "Shopping list, with what you hold taken off, and a one-click send to Auctionator",
+        "Recipe finder: how a recipe is learned and who sells or drops it, with an arrow to the nearest place",
+        "Learns vendors, quest offers and trainers as you play",
+        "Each step shows the average crafts and how many to buy for (a buffer for bad luck: enough 9 times out of 10)",
+        "Only plans recipes that still give skill-ups, and buys recipe manuals from vendors when that is the way",
+        "With Forever Lazy installed, Skillbench is the planner and /lazy skillup hands over to it",
+    } },
+}
