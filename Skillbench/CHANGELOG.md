@@ -1,5 +1,10 @@
 # Skillbench changelog
 
+## 0.1.2
+
+### Fixed
+- No more tripping over a vendor or trainer the game hides from addons.
+
 ## 0.1.1
 
 Fully restart the game after updating (this version adds a new file).
