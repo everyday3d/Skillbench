@@ -1,5 +1,15 @@
 # Skillbench changelog
 
+## 0.2.0
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- A Craft button on the step you are on. It stops when the step's skill is reached, so nothing is wasted.
+- A part you can make from what is in your bags has its own Craft button.
+- A red line says what you are missing.
+- A workbench tab on the Professions window opens the planner on that profession.
+
 ## 0.1.2
 
 ### Fixed

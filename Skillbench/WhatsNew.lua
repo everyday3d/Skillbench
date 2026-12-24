@@ -1,6 +1,13 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.0", changes = {
+        "Fully restart the game after updating (this version adds a new file).",
+        "A Craft button on the step you are on. It stops when the step's skill is reached, so nothing is wasted.",
+        "A part you can make from what is in your bags has its own Craft button.",
+        "A red line says what you are missing.",
+        "A workbench tab on the Professions window opens the planner on that profession.",
+    } },
     { version = "0.1.2", changes = {
         "No more tripping over a vendor or trainer the game hides from addons.",
     } },
