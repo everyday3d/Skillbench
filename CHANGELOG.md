@@ -1,5 +1,10 @@
 # Skillbench changelog
 
+## 0.2.1
+
+### Fixed
+- The Craft buttons now say what happened in a small box above the planner: what you are missing, or that the game did not start the craft.
+
 ## 0.2.0
 
 Fully restart the game after updating (this version adds a new file).

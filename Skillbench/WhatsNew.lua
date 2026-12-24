@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.1", changes = {
+        "The Craft buttons now say what happened in a small box above the planner: what you are missing, or that the game did not start the craft.",
+    } },
     { version = "0.2.0", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "A Craft button on the step you are on. It stops when the step's skill is reached, so nothing is wasted.",
