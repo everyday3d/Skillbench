@@ -1,5 +1,12 @@
 # Skillbench changelog
 
+## 0.3.0
+
+Merry Christmas!
+
+### New
+- All recipes: a button on the planner lists every recipe of a profession by group, marks the ones you know, and opens to show where a recipe comes from and what it needs.
+
 ## 0.2.1
 
 ### Fixed

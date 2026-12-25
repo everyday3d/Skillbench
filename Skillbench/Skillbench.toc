@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Skillbench
 ## Notes: A tradeskill helper: the cheapest way to level any profession, and where every recipe comes from.
-## Version: 0.2.1
-## X-Whats-New: 0.2.1 | The Craft buttons say what happened, in a box that stays put.
+## Version: 0.3.0
+## X-Whats-New: 0.3.0 | Merry Christmas! Every recipe, in one list.
 ## Author: everyday3d
 ## X-Website: https://github.com/everyday3d/Skillbench
 ## License: GPL-3.0-or-later

@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.0", changes = {
+        "Merry Christmas!",
+        "All recipes: a button on the planner lists every recipe of a profession by group, marks the ones you know, and opens to show where a recipe comes from and what it needs.",
+    } },
     { version = "0.2.1", changes = {
         "The Craft buttons now say what happened in a small box above the planner: what you are missing, or that the game did not start the craft.",
     } },
