@@ -1,5 +1,10 @@
 # Skillbench changelog
 
+## 0.4.1
+
+### Fixed
+- A bordered frame can no longer be filled solid white by the rounded corners.
+
 ## 0.4.0
 
 Fully quit and restart the game after updating (there are new files).
