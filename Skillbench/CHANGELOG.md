@@ -1,5 +1,13 @@
 # Skillbench changelog
 
+## 0.4.0
+
+Fully quit and restart the game after updating (there are new files).
+
+### Changed
+- The Skill-Up Planner fills the profession window, with item pictures, numbered steps and a skill bar, and no longer drags out of it.
+- Buttons, boxes, rows and profession tabs are rounded.
+
 ## 0.3.1
 
 Fully quit and restart the game after updating (there is a new file).

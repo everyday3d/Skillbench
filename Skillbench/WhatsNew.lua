@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.4.0", changes = {
+        "Fully quit and restart the game after updating (there are new files).",
+        "The Skill-Up Planner fills the profession window, with item pictures, numbered steps and a skill bar, and no longer drags out of it.",
+        "Buttons, boxes, rows and profession tabs are rounded.",
+    } },
     { version = "0.3.1", changes = {
         "Fully quit and restart the game after updating (there is a new file).",
         "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
