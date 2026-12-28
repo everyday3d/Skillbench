@@ -1,5 +1,12 @@
 # Skillbench changelog
 
+## 0.3.1
+
+Fully quit and restart the game after updating (there is a new file).
+
+### Changed
+- Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.
+
 ## 0.3.0
 
 Merry Christmas!

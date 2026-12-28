@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.1", changes = {
+        "Fully quit and restart the game after updating (there is a new file).",
+        "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
+    } },
     { version = "0.3.0", changes = {
         "Merry Christmas!",
         "All recipes: a button on the planner lists every recipe of a profession by group, marks the ones you know, and opens to show where a recipe comes from and what it needs.",
