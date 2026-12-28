@@ -42,3 +42,9 @@ A tradeskill helper for WoW Forever: the cheapest way to level any profession, a
 Recipe data: the client's own tables, with the recipe list and learn levels checked against OneForAll by Smoergi (GPL-3.0).
 
 GPL-3.0-or-later.
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
